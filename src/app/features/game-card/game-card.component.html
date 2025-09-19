@@ -1,0 +1,9 @@
+<div class="relative bg-white shadow-lg rounded-md overflow-hidden group">
+    <!-- Imagem ocupando 100% -->
+    <img alt="{{gameCards.title}}" src="{{gameCards.imgSrc}}"
+        class="w-full object-cover group-hover:scale-110 transition-all delay-75" />
+    
+    <!-- Informações sobre a imagem -->
+    <app-card-info [title]="gameCards.title" [description]="gameCards.description" [console]="gameCards.console" [tag]="gameCards.tag" [price]="gameCards.price" [isFree]="gameCards.isFree"></app-card-info>
+    
+</div>

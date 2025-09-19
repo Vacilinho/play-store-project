@@ -1,0 +1,14 @@
+<div
+    class="absolute flex flex-col gap-2 bottom-0 left-0 w-full bg-black/50 backdrop-blur-sm p-4 group-hover:py-6 transition-all delay-100">
+    <div>
+        <p class="text-white text-2xl font-bold">{{title}}</p>
+        <p class="text-white/90 text-base font-semibold">{{description}}</p>
+    </div>
+    <div class="flex flex-row justify-between">
+        <div class="flex flex-row gap-3">
+            <p class="text-white text-lg font-semibold">{{console}}</p>
+            <p class="text-white/70 text-lg font-medium">| {{tag}}</p>
+        </div>
+        <p class="text-white text-lg font-semibold">{{isFree ? 'Gratis' : 'R$ ' + price}}</p>
+    </div>
+</div>

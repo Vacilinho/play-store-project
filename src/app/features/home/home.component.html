@@ -1,0 +1,9 @@
+<section class="bg-gradient-to-l from-blue-500 to-blue-800 w-full h-svh flex justify-center items-center">
+    <div class="container w-full mx-auto flex flex-row py-10">
+        <div class="w-full flex flex-row gap-2">
+            @for(gameCard of gameCards; track $index){
+            <app-game-card [gameCards]="gameCard"></app-game-card>
+            }
+        </div>
+    </div>
+</section>
